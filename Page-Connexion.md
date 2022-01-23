@@ -1,5 +1,3 @@
-# Page Connexion
-
 ### Objectif :
 La page de connexion doit permettre à un élève ou à un bénévole de se connecter. 
 Toutes les autres pages ne sont accessibles qu’une fois connecté à un compte. 
@@ -25,7 +23,7 @@ Cette page doit intégrer :
 
 Diagramme de cas d'usage - connexion 
 
-
+[[https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/master/diagrams/Login.png|alt=application presentation schema]]
 
 ***
 ### User stories
