@@ -21,9 +21,9 @@ Cette page doit intégrer :
 
 ***
 
-Diagramme de cas d'usage - connexion 
+#### Diagramme de cas d'usage - connexion 
 
-[[https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/blob/master/diagrams/Login.png|alt=application presentation schema]]
+[[https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/blob/master/Diagrams/Login.png|alt=login diagram]]
 
 ***
 ### User stories
