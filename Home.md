@@ -1,3 +1,5 @@
+
+
 # Documentation de Learn@Home
 
 Learn@Home est une association qui met en relation des enfants en difficulté scolaire avec des tuteurs bénévoles. 
@@ -16,7 +18,9 @@ Liens utiles :
 * Maquette Figma.
 * Kanban du projet (partie "Analyse").
 
-
+![logo](https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/img/P10_FullLogo.png)
 
 L'application se compose d'une page de connexion menant à un tableau de bord. Un menu permet de naviguer entre le tableau de bord, le calendrier, la liste des tâches et le messagerie instantanée (chat). 
 Deux types d'utilisateurs sont envisagés, bénévoles ou élèves. Seuls les utilisateurs enregistrés ont accès à l'application.
+
+![learn at home logo](/img/P10_FullLogo.png)
