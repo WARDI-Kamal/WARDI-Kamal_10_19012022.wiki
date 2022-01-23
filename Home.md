@@ -24,7 +24,6 @@ Liens utiles :
 L'application se compose d'une page de connexion menant à un tableau de bord. Un menu permet de naviguer entre le tableau de bord, le calendrier, la liste des tâches et le messagerie instantanée (chat). 
 Deux types d'utilisateurs sont envisagés, bénévoles ou élèves. Seuls les utilisateurs enregistrés ont accès à l'application.
 
-[[|alt=application's schema]]
 <p align="center">
-  <img src="https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/blob/master/img/.png" alt="application\'s schema"/>
+  <img src="https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/blob/master/img/application.png" alt="application\'s schema"/>
 </p>
