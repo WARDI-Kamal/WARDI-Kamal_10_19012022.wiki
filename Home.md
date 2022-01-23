@@ -1,2 +1,22 @@
-Documentation de Learn@Home
+# Documentation de Learn@Home
 
+Learn@Home est une association qui met en relation des enfants en difficulté scolaire avec des tuteurs bénévoles. 
+Leur objectif est de permettre à leurs élèves et à leurs bénévoles de communiquer plus facilement, directement depuis leur site.
+
+À partir des besoins client, la documentation github contient pour chaque page de l’application : l'objectif de la page, les questions que je dois préciser avec le client, les composants essentiels qui doivent être développés, des user stories et un diagramme de cas d'usages (draw.io).
+
+
+
+Documentation :
+* Home.
+* Pages : Connexion | Dashboard | Chat | Agenda | Liste de tâches.
+
+Liens utiles :
+* Repos Github.
+* Maquette Figma.
+* Kanban du projet (partie "Analyse").
+
+
+
+L'application se compose d'une page de connexion menant à un tableau de bord. Un menu permet de naviguer entre le tableau de bord, le calendrier, la liste des tâches et le messagerie instantanée (chat). 
+Deux types d'utilisateurs sont envisagés, bénévoles ou élèves. Seuls les utilisateurs enregistrés ont accès à l'application.
