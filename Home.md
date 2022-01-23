@@ -26,5 +26,5 @@ Deux types d'utilisateurs sont envisagés, bénévoles ou élèves. Seuls les ut
 
 [[|alt=application's schema]]
 <p align="center">
-  <img src="https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/blob/master/img/application.png" alt="application\'s schema"/>
+  <img src="https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/blob/master/img/.png" alt="application\'s schema"/>
 </p>
