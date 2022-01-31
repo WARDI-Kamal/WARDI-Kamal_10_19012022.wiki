@@ -12,7 +12,6 @@ Leur objectif est de permettre à leurs élèves et à leurs bénévoles de comm
 
 
 Documentation :
-* [Home](https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/wiki).
 * Pages : [Connexion](https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/wiki/1.-Connexion) | [Dashboard](https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/wiki/2.-Dashboard) | [Chat](https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/wiki/3.-Chat) | [Calendrier](https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/wiki/4.-Calendrier) | [Liste de tâches](https://github.com/WARDI-Kamal/WARDI-Kamal_10_19012022/wiki/5.-ToDo-List).
 
 Liens utiles :
